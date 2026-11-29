@@ -70,7 +70,7 @@ The default is confirmation in chat followed by `publish_now` or `publish_schedu
 
 ## Limits
 
-- Free plan: 5 posts per calendar month, reset on the 1st. One publish counts as one post however many platforms it goes to. Scheduling goes up to 2 months ahead (12 months on paid plans).
+- Free plan: 3 posts per calendar month, reset on the 1st. One publish counts as one post however many platforms it goes to. Scheduling goes up to 2 months ahead (12 months on paid plans).
 - Posts through AI assistants are capped per profile per UTC day: 10 on paid plans, 5 on free, counted on the day the post publishes. If a batch would pass the cap, move the extra posts to another day and say why.
 - `generate_content` (Socialync's AI captions) needs a paid plan. On free, write the text yourself.
 - `check_quota` has the live numbers. Use them.

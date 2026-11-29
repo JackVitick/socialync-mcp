@@ -20,7 +20,7 @@ https://mcp.socialync.io/mcp
 
 Transport: Streamable HTTP. Discovery document (tools, platforms, auth, limits, as JSON): https://mcp.socialync.io/.well-known/mcp
 
-**MCP and API access are on the free plan.** $0, no credit card, 5 posts a month on 7 platforms (X is on paid plans). Your agent can connect and publish without anyone reaching for a card. Paid plans start at $20/month for unlimited posts and 5 connected accounts (Starter $20, Creator $30 for 10 accounts, Agency $99 for 100, extra accounts from $2 a month). [Plans and pricing](https://www.socialync.io/go/github-pricing).
+**MCP and API access are on the free plan.** $0, no credit card, 3 posts a month on 7 platforms (X is on paid plans). Your agent can connect and publish without anyone reaching for a card. Paid plans start at $20/month for unlimited posts and 5 connected accounts (Starter $20, Creator $30 for 10 accounts, Agency $99 for 100, extra accounts from $2 a month). [Plans and pricing](https://www.socialync.io/go/github-pricing).
 
 Limits worth knowing: 1 API key per brand, and 10 AI-created posts per day per brand on paid plans (5 on free).
 
@@ -184,7 +184,7 @@ Or install the plugin, which adds the same server and the six skills. This repos
 
 ## Cursor and Grok Bot plugin
 
-This repository is also the Cursor plugin (`.cursor-plugin/plugin.json`, `mcp.json`, `skills/`, `assets/logo.png`). Install from the Cursor Marketplace (search "Socialync") once listed, or add the MCP URL directly as above. Skills in `skills/` tell the agent how to draft, schedule, plan a week of posts, or inspect the queue.
+This repository is also the Cursor plugin (the `.cursor-plugin` manifest, `mcp.json`, the `skills` folder and a logo). Install from the Cursor Marketplace (search "Socialync") once listed, or add the MCP URL directly as above. Skills in `skills/` tell the agent how to draft, schedule, plan a week of posts, or inspect the queue.
 
 ## Tools
 

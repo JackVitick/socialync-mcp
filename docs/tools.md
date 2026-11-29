@@ -123,15 +123,15 @@ Open paid UGC jobs (brand deals, creator gigs) on the Socialync marketplace, new
 ## Plan and rate limits
 
 MCP and API access are included on the free plan. A user can sign up for $0 with no
-credit card and publish 5 posts per calendar month across 7 platforms (X requires a
+credit card and publish 3 posts per calendar month across 7 platforms (X requires a
 paid plan), with one brand and two months of scheduling horizon. Paid plans start at
 $20/month for 5 connected accounts, lift the post cap, connect X, and extend
 scheduling to 12 months ahead.
 
-One publish counts as one post no matter how many platforms it targets, so five posts
-can mean up to twenty-five platform posts a month on a free account, which connects up
+One publish counts as one post no matter how many platforms it targets, so three posts
+can mean up to fifteen platform posts a month on a free account, which connects up
 to five accounts. Plan batches with that in mind: a five-platform cross-post spends one
-of the five.
+of the three.
 
 One API key per brand. Up to 10 agent-created posts per day per brand on paid plans, 5
 on the free plan. `generate_content` is paid-plan only. Read live values from

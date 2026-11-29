@@ -30,9 +30,7 @@ Follow the consent rule from the `schedule-social-post` skill: show the post in 
 ## Upload
 
 1. `create_media_upload` with `files`: one entry per slide in order, each with `fileName`, `contentType` (for example `image/png`) and `sizeBytes`. Up to 10 images, 25 MB each.
-2. For each returned `uploadUrl`, send the file's bytes with an HTTP PUT and the same `Content-Type`, for example:
-   `curl -sS -X PUT -H "Content-Type: image/png" --data-binary @slide-01.png "<uploadUrl>"`
-   The URLs expire after 1 hour.
+2. For each returned `uploadUrl`, send that slide file's raw bytes as the body of an HTTP PUT request, with a `Content-Type` header matching the `contentType` you declared for it. Use whatever HTTP client the environment already has. The URLs expire after 1 hour.
 3. `finalize_media_upload` with the `uploadId`. It returns one `mediaId` that carries every slide in order.
 
 ## Schedule

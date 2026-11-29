@@ -5,6 +5,7 @@
   "author": { "name": "Jack Vitick", "email": "support@socialync.io" },
   "homepage": "https://www.socialync.io/go/claude-plugin",
   "repository": "https://github.com/JackVitick/socialync-mcp",
+  "privacyPolicyUrl": "https://www.socialync.io/privacy-policy",
   "license": "MIT",
   "keywords": ["socialync", "social-media", "instagram", "tiktok", "youtube", "linkedin", "schedule", "cross-post"]
 }

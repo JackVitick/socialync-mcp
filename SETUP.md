@@ -14,7 +14,7 @@ Clients that cannot open a browser can use a per-brand API key from https://www.
 
 ## Plan facts
 
-- The free plan includes MCP: $0, no credit card, 5 posts per calendar month across 7 platforms (X requires a paid plan). One publish counts as one post however many platforms it targets.
+- The free plan includes MCP: $0, no credit card, 3 posts per calendar month across 7 platforms (X requires a paid plan). One publish counts as one post however many platforms it targets.
 - Paid plans start at $20/month for 5 connected accounts with unlimited posts. Read live numbers from `check_quota` rather than assuming.
 - AI caption generation (`generate_content`) is a paid-plan feature.
 
